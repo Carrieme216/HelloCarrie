@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+                <style>.lw { font-size: 60px; font-family: Arial, Helvetica, sans-serif; }</style>
+            </head>
+            <body>
+                
+ 
+    <meta charset="UTF-8">
+    <title>🌍Planets🌍</title>
+
+
+ <center>
+    
+    <h1>Eight Planets</h1>
+    
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3Xe2JFDy-CgPVPO8myhuQzGQHjBMFOKacQg&amp;s" width="50%"><br>
+    <button onclick="planet()">Go!</button>
+    <p id="Hello">Venus</p>
+
+</center>
+
+
+                <script>var verses = [
+"Mercury",
+"Venus",
+"Earth",
+"Mars",
+"Jupiter",
+"Saturn",
+"Uranus",
+"Neptune"
+]
+
+function planet(){
+ var random = parseInt(Math.random() * 8);
+ document.getElementById("Hello").innerText = verses[random];
+
+}</script>
+            
+        
+    </body>
